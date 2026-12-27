@@ -20,9 +20,28 @@ For other FireTV device firmware visit the following:<br>
 Panasonic Z95B OLED (2025)<br>
 | Date | Version | Download | Size | MD5 |
 |:----:|:-------:|:--------:|:----:|:---:|
-| 2026-09-07 | FireOS 8.1.8.0 (RS8180.3742) | [update-kindle-lassen-lp-RS8180_user_3742_0032280321668.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/8/6/23465130-b570-4e09-8eb9-f6e943b369e6/update-kindle-lassen-lp-RS8180_user_3742_0032280321668.bin) | 967.4MB | 395a559fc5036d5b41ac047a9d3437e4 |
+| 2026-08-06 | FireOS 8.1.8.0 (RS8180.3742) | [update-kindle-lassen-lp-RS8180_user_3742_0032280321668.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/8/6/23465130-b570-4e09-8eb9-f6e943b369e6/update-kindle-lassen-lp-RS8180_user_3742_0032280321668.bin) | 967.4MB | 395a559fc5036d5b41ac047a9d3437e4 |
 | 2026-10-29 | FireOS 8.1.8.5 (RS8185.3896) | [update-kindle-lassen-lp-RS8185_user_3896_0033018558596.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/29/dd2922bc-72eb-4af6-bd1c-898e9af11c13/update-kindle-lassen-lp-RS8185_user_3896_0033018558596.bin) | 974.9MB | e9d5f5c2d10ba227d9c94d2f5eae491d |
+| 2026-12-03 | FireOS 8.1.8.5 (RS8185.3902) | [update-kindle-lassen-lp-RS8185_user_3902_0033018560132.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/12/3/1d42c1e6-57e1-40d0-a7ff-13fe3c81ceed/update-kindle-lassen-lp-RS8185_user_3902_0033018560132.bin) | 974.9MB | 475a052372f2937eb174a4f35d5a21d9 |
 
+
+Fire TV 4K F50 Series Insignia (2025)<br>
+| Date | Version | Download | Size | MD5 |
+|:----:|:-------:|:--------:|:----:|:---:|
+| 2026-11-13 | FireOS 8.1.8.6 (RS8186.3975) | [update-kindle-ginza-hb-RS8186_user_3975_0033085687684.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/13/1646a093-a524-4801-8dd1-c70315dfc8d2/update-kindle-ginza-hb-RS8186_user_3975_0033085687684.bin) | 776.1MB | 884c43667df1930f7a9e1c618120e561 |
+
+
+Xiaomi Smart TV F Pro 55 (2025)<br>
+| Date | Version | Download | Size | MD5 |
+|:----:|:-------:|:--------:|:----:|:---:|
+| 2026-01-08 | FireOS 8.1.6.0 (RS8160.3372) | [update-kindle-ginzaeu-nm-RS8160_user_3372_0030501842052.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/1/8/3da220ff-15c8-473c-b7b5-449eaa31c0c5/update-kindle-ginzaeu-nm-RS8160_user_3372_0030501842052.bin) | 818.7MB | 13796d94423106d049781c652e032945 |
+| 2026-11-17 | FireOS 8.1.8.6 (RS8186.3976) | [update-kindle-ginzaeu-nm-RS8186_user_3976_0033085687940.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/17/452627d5-6928-4dbb-8085-7fc4e6d43aa3/update-kindle-ginzaeu-nm-RS8186_user_3976_0033085687940.bin) | 858.9MB | 0fc0b8ec08f0df4b3ae52353917eee08 |
+
+
+TCL S4/S5/Q5/Q6 Series 4K UHD HDR LED (2024)<br>
+| Date | Version | Download | Size | MD5 |
+|:----:|:-------:|:--------:|:----:|:---:|
+| 2026-11-13 | FireOS 8.1.8.6 (RS8186.3975) | [update-kindle-ginza-dt-RS8186_user_3975_0033085687684.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/13/69943634-dd8b-4ba0-9793-5f3653e95d32/update-kindle-ginza-dt-RS8186_user_3975_0033085687684.bin) | 824.1MB | d147b734a9576fe3381452da5bf534c0 |
 
 
 Amazon Fire TV 4-series 4K UHD smart TV (4K\*\*N400\* - 2024)<br>
@@ -48,14 +67,14 @@ Toshiba Class C350 Series LED 4K UHD Smart Fire TV (2024)<br>
 | Date | Version | Download | Size | MD5 |
 |:----:|:-------:|:--------:|:----:|:---:|
 | 2025-12-15 | FireOS 7.7.0.8 (PS7708.5501) | [update-kindle-hazel-hh-PS7708_user_5501_0034394701188.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2025/11/24/23b01cfc-2340-4e0a-91c8-f0b43b3b6f88/update-kindle-hazel-hh-PS7708_user_5501_0034394701188.bin) | 783.8MB | be74964f327cab46ec60ad70890312ca |
-| 2026-06-29 | FireOS 7.7.1.4 (PS7714.5507) | [update-kindle-hazel-hh-PS7714_user_5507_0035602662276.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/6/22/9cb705c4-7274-40eb-981e-4bf816be7095/update-kindle-hazel-hh-PS7714_user_5507_0035602662276.bin) | 777.3MB | d01d79f5b421500dcebb322dfd82740c |        
-| 2026-11-01 | FireOS 7.7.1.7 (PS7717.5746) | [update-kindle-hazel-hh-PS7717_user_5746_0036408029828.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/28/e4e0ef28-a606-4ca5-82c3-cf996d840a06/update-kindle-hazel-hh-PS7717_user_5746_0036408029828.bin) | 782.5MB | f89c1bf0c7b73c28b537e30986c4c533 |
-| 2026-12-01 | FireOS 7.7.1.8 (PS7718.5826) | [update-kindle-hazel-hh-PS7718_user_5826_0036609376900.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/13/7a553896-3776-4773-a8a3-874b435a2e50/update-kindle-hazel-hh-PS7718_user_5826_0036609376900.bin) | 783.2MB | 5fb4df28a2815d1dadbc0246cab9bff6 |
+| 2026-06-22 | FireOS 7.7.1.4 (PS7714.5507) | [update-kindle-hazel-hh-PS7714_user_5507_0035602662276.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/6/22/9cb705c4-7274-40eb-981e-4bf816be7095/update-kindle-hazel-hh-PS7714_user_5507_0035602662276.bin) | 777.3MB | d01d79f5b421500dcebb322dfd82740c |        
+| 2026-10-28 | FireOS 7.7.1.7 (PS7717.5746) | [update-kindle-hazel-hh-PS7717_user_5746_0036408029828.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/28/e4e0ef28-a606-4ca5-82c3-cf996d840a06/update-kindle-hazel-hh-PS7717_user_5746_0036408029828.bin) | 782.5MB | f89c1bf0c7b73c28b537e30986c4c533 |
+| 2026-11-13 | FireOS 7.7.1.8 (PS7718.5826) | [update-kindle-hazel-hh-PS7718_user_5826_0036609376900.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/13/7a553896-3776-4773-a8a3-874b435a2e50/update-kindle-hazel-hh-PS7718_user_5826_0036609376900.bin) | 783.2MB | 5fb4df28a2815d1dadbc0246cab9bff6 |
 
 Toshiba UF3D (43UF3D53 - 2024)
 | Date | Version | Download | Size | MD5 |
 |:----:|:-------:|:--------:|:----:|:---:|
-| 2026-11-11 | FireOS 7.7.1.7 (PS7717.5744) | [update-kindle-juliana-PS7717_user_5744_0036408029316.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/20/cdd05d4b-4b34-4c91-8ce3-9e7e478e1f08/update-kindle-juliana-PS7717_user_5744_0036408029316.bin) | 931.7MB | 160515e0ea081493e3c43e81664b2b3e |
+| 2026-10-20 | FireOS 7.7.1.7 (PS7717.5744) | [update-kindle-juliana-PS7717_user_5744_0036408029316.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/20/cdd05d4b-4b34-4c91-8ce3-9e7e478e1f08/update-kindle-juliana-PS7717_user_5744_0036408029316.bin) | 931.7MB | 160515e0ea081493e3c43e81664b2b3e |
 
 
 TCL S4 Series 4K UHD HDR LED (\*\*S450F - 2023)<br>
@@ -141,6 +160,7 @@ Amazon Fire TV 4-series 4K UHD smart TV (4K\*\*N400\* - 2021) [AFTTI43]<br>
 | 2026-09-22 | FireOS 7.7.1.7 (PS7717.5741) | [update-kindle-brandenburg-PS7717_user_5741_0036408028548.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/9/22/1ce10646-20e5-43a6-a518-4afd01be3e0d/update-kindle-brandenburg-PS7717_user_5741_0036408028548.bin) | 989.3MB | 771d0b9aaf0aa08c8ca5e108382f3b06 |
 | 2026-10-28 | FireOS 7.7.1.7 (PS7717.5746) | [update-kindle-brandenburg-PS7717_user_5746_0036408029828.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/28/008d7150-708e-4627-981b-034d59d03d8f/update-kindle-brandenburg-PS7717_user_5746_0036408029828.bin) | 989.1MB | b7861ad10438dbde699a676cafa63be2 |
 | 2026-11-13 | FireOS 7.7.1.8 (PS7718.5826) | [update-kindle-brandenburg-PS7718_user_5826_0036609376900.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/13/7a146b5f-bf1b-4820-a085-2ced2e8b186d/update-kindle-brandenburg-PS7718_user_5826_0036609376900.bin) | 990.0MB | 5d4e46787fe7a6b0c51d3be37b609c9d |
+| 2026-12-19 | FireOS 7.7.1.9 (PS7719.5896) | [update-kindle-brandenburg-PS7719_user_5896_0036877830276.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/12/19/41095451-4895-4def-bfe5-42a0af0e2b45/update-kindle-brandenburg-PS7719_user_5896_0036877830276.bin) | 990.7MB | c9890ed30b864fa61e774c3fcb486e50 |
 
 
 
