@@ -75,6 +75,7 @@ Toshiba UF3D (43UF3D53 - 2024)
 | Date | Version | Download | Size | MD5 |
 |:----:|:-------:|:--------:|:----:|:---:|
 | 2026-10-20 | FireOS 7.7.1.7 (PS7717.5744) | [update-kindle-juliana-PS7717_user_5744_0036408029316.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/10/20/cdd05d4b-4b34-4c91-8ce3-9e7e478e1f08/update-kindle-juliana-PS7717_user_5744_0036408029316.bin) | 931.7MB | 160515e0ea081493e3c43e81664b2b3e |
+| 2026-11-15 | FireOS 7.7.1.8 (PS7718.5827) | [update-kindle-juliana-PS7718_user_5827_0036609377156.bin](https://d1s31zyz7dcc2d.cloudfront.prod.ota-cloudfront.net/2026/11/15/05e38d16-55d1-4e88-a677-794945120b6c/update-kindle-juliana-PS7718_user_5827_0036609377156.bin) | 931.9MB | 1a46a6c4091a10206ab74b3958791d07 |
 
 
 TCL S4 Series 4K UHD HDR LED (\*\*S450F - 2023)<br>
